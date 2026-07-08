@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-brand-50: #f3f1ff;
+  --color-brand-100: #e9e5ff;
+  --color-brand-200: #d5cdff;
+  --color-brand-300: #b6a5ff;
+  --color-brand-400: #9575ff;
+  --color-brand-500: #7c4dff;
+  --color-brand-600: #6c2fef;
+  --color-brand-700: #5a22cc;
+  --color-brand-800: #4a1da6;
+  --color-brand-900: #3d1c85;
+
+  --color-sky-start: #5b8def;
+  --color-sky-end: #a78bfa;
+
+  --color-theme-adl: #34b3a1;
+  --color-theme-arm: #f0785a;
+  --color-theme-hand: #7c4dff;
+  --color-theme-balance: #2f8fd6;
+  --color-theme-cognitive: #e0a92e;
+  --color-theme-life: #d64f8f;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer utilities {
+  .gradient-splash {
+    background: linear-gradient(180deg, var(--color-sky-start) 0%, var(--color-sky-end) 100%);
+  }
+
+  .app-frame {
+    max-width: 430px;
+    margin-inline: auto;
+    height: 100dvh;
+    background: #f7f7fb;
+    position: relative;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.04);
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
